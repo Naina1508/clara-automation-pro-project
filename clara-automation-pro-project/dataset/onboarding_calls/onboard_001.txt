@@ -1,0 +1,7 @@
+Business hours are actually 8am to 6pm CST.
+
+Emergency definition also includes alarm faults.
+
+If transfer fails after 60 seconds dispatch must be notified.
+
+Never create sprinkler jobs in ServiceTrade.

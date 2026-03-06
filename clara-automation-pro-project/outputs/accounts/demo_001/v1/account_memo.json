@@ -1,0 +1,14 @@
+{
+  "services_supported": [
+    "sprinkler service"
+  ],
+  "emergency_definition": [
+    "fire alarm",
+    "sprinkler leak"
+  ],
+  "notes": "generated from demo",
+  "company_name": "ABC Fire Protection",
+  "business_hours": "9am to 5pm",
+  "office_address": "120 Main Street Dallas.",
+  "account_id": "demo_001"
+}
